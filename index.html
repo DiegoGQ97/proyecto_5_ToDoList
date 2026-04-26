@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To do list</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+
+<!--   input-->
+
+    <div class="container">
+
+        <h1>To do list</h1>
+
+        <div class="input-section">
+
+
+            <label for="nuevaTarea">Nueva tarea</label>
+            <div class="input-group">
+                <input type="text" id="nuevaTarea" placeholder="Ej. Hacer aseo en el depa">
+                <button id="btnAgregar">Agregar</button>
+            </div>
+        </div>
+
+
+<!-- contador -->
+
+        <div class="dashboard">
+
+
+            <div class="stats">
+                <p>Total: <b id="totalTareas">0</b></p>
+                <p>Realizadas: <b id="realizadasTareas">0</b></p>
+
+
+            </div>
+
+
+<!-- tabla -->
+
+            <table class="tarea-table">
+
+
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Tarea</th>
+                        <th>Estado</th>
+                        <th>Acción</th>
+                    </tr>
+                </thead>
+                <tbody id="listaTareas"></tbody>
+            </table>
+        </div>
+    </div>
+
+
+
+
+    <script src="./assets/javascript/script.js"></script>
+</body>
+</html>
